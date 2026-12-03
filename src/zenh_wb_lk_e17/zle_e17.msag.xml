@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZLE_E17</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>ENH_17 - Block delivery for customer group</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZLE_E17</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>Item &amp; not copied: customer group &amp; is on hold</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

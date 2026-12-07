@@ -1,0 +1,6 @@
+"Name: \PR:SAPMV50A\FO:USEREXIT_MOVE_FIELD_TO_LIPS\SE:END\EI
+ENHANCEMENT 0 ZE25_DLV_ITEM_HANDLING.
+IF cvbap-zzhandling_note IS NOT INITIAL.
+  lips-zzhandling_note = cvbap-zzhandling_note.
+ENDIF.
+ENDENHANCEMENT.

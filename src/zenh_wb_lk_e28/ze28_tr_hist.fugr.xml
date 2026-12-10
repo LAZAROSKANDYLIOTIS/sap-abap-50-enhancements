@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>ENH_28 - Transport history of a program</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LZE28_TR_HISTTOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLZE28_TR_HIST</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>Z_E28_SHOW_TR_HISTORY</FUNCNAME>
+     <SHORT_TEXT>ENH_28 - Show transport history</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>IV_OBJ_NAME</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>TROBJ_NAME</TYP>
+      </RSIMP>
+     </IMPORT>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>IV_OBJ_NAME</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Object Name in Object List</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

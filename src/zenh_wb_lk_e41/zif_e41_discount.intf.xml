@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_INTF" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOINTERF>
+    <CLSNAME>ZIF_E41_DISCOUNT</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>Interface for BAdI: ZBADI_E41_DISCOUNT</DESCRIPT>
+    <EXPOSURE>2</EXPOSURE>
+    <STATE>1</STATE>
+    <UNICODE>X</UNICODE>
+   </VSEOINTERF>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_DISCOUNT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Discount percent for an amount</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+   <DESCRIPTIONS_SUB>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_DISCOUNT</CMPNAME>
+     <SCONAME>EV_PERCENT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Asset Retirement: Percentage Rate</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_DISCOUNT</CMPNAME>
+     <SCONAME>IV_AMOUNT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>8(15)-character value field with 2 decimal places</DESCRIPT>
+    </SEOSUBCOTX>
+   </DESCRIPTIONS_SUB>
+  </asx:values>
+ </asx:abap>
+</abapGit>
